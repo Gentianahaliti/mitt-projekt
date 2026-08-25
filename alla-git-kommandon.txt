@@ -1,0 +1,129 @@
+GIT-KOMMANDON
+
+1. Gå till rätt plats
+
+Get-Location
+
+Visar vilken mapp terminalen står i.
+
+cd "C:\Users\Administrator\MAI26MA"
+
+Går till en viss mapp.
+
+
+2. Skapa en projektmapp
+
+mkdir mitt-projekt
+cd mitt-projekt
+
+mkdir skapar en mapp.
+cd går in i mappen.
+
+
+3. Skapa en fil
+
+New-Item utvecklare.txt
+
+Skapar filen utvecklare.txt.
+
+code utvecklare.txt
+
+Öppnar filen i VS Code. Skriv text och spara med Ctrl + S.
+
+Get-ChildItem
+
+Visar filer och mappar i den aktuella mappen.
+
+
+4. Starta Git i projektmappen
+
+git init
+
+Skapar ett lokalt Git-repository.
+
+
+5. Kontrollera ändringar
+
+git status
+
+Visar vilka filer som har ändrats eller skapats.
+
+
+6. Lägg till filen i Git
+
+git add utvecklare.txt
+
+Lägger till bara filen utvecklare.txt.
+
+Om du vill lägga till alla ändrade filer:
+
+git add .
+
+
+7. Spara ändringen med en commit
+
+git commit -m "Skapade filen utvecklare"
+
+Commit sparar ändringen i Git. Skriv en kort beskrivning inom citattecknen.
+
+
+8. Koppla projektet till GitHub
+
+git remote add origin https://github.com/ANVANDARNAMN/REPOSITORY-NAMN.git
+
+Byt ut adressen mot länken till ditt GitHub-repository.
+
+Kontrollera kopplingen med:
+
+git remote -v
+
+
+9. Använd huvudgrenen main
+
+git branch -M main
+
+
+10. Skicka projektet till GitHub första gången
+
+git push -u origin main
+
+
+11. Uppdatera en fil senare
+
+Spara först filen med Ctrl + S. Kör sedan:
+
+git status
+git add utvecklare.txt
+git commit -m "Uppdaterade utvecklarfilen"
+git push
+
+
+12. Uppdatera alla ändrade filer
+
+Spara filerna och kör:
+
+git status
+git add .
+git commit -m "Uppdaterade projektet"
+git push
+
+
+VANLIG ORDNING VID EN NY UPPDATERING
+
+1. Ändra texten i filen.
+2. Spara med Ctrl + S.
+3. git status
+4. git add filnamn
+5. git commit -m "Beskriv ändringen"
+6. git push
+
+
+OM DU RADERAR ÄNDRINGAR AV MISSTAG
+
+git restore filnamn
+
+Exempel:
+
+git restore utvecklare.txt
+
+Det återställer filen till den senast sparade versionen i Git. Använd kommandot försiktigt, eftersom osparade ändringar kan försvinna.
