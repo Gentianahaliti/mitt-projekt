@@ -1,0 +1,1 @@
+jag gör flera övningar så att det sätter sig bättre och jag förstår mer
